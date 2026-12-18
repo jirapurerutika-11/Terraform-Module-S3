@@ -1,4 +1,4 @@
-# terraform-module-s3
+# Terraform-Module-S3
 
 Terraform module to create an AWS S3 bucket with versioning and AES256 encryption.
 
